@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
+import { legacyRedirects } from "./src/lib/redirects";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Legacy paths, including /ceni-i-finansirane, answer with 301.
+  skipTrailingSlashRedirect: true,
+  async redirects() {
+    return legacyRedirects();
+  },
 };
 
 export default nextConfig;
