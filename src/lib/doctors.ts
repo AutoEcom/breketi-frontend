@@ -52,7 +52,7 @@ export const doctors: Doctor[] = [
       "д-р Анита Радева води ортодонтските лечения в Breketi. Сертифицирана е по Six Month Smiles и Invisalign.",
     intro:
       "Води дискретните лечения в Breketi — Six Month Smiles и Invisalign. Зад усмивката стои дълго обучение в биомеханиката, клас II корекциите и дигиталния план.",
-    image: "/doctors/dr-anita-radeva.jpg",
+    image: "/doctors/anita-radeva.jpg",
     imageAlt: "Портрет на д-р Анита Радева",
     philosophy:
       "Лечението започва, когато планът е ясен. Срокът и системата се избират за конкретния човек — Six Month Smiles или Invisalign — и се виждат преди първата стъпка.",
@@ -130,7 +130,7 @@ export const doctors: Doctor[] = [
       "д-р Мирослав Василев съчетава ортодонтия и имплантология в екипа на Breketi.",
     intro:
       "Съчетава подредбата на усмивката с имплантната работа. Когато случаят иска и двете, планът ги държи заедно — от биомеханиката до All-on-4.",
-    image: "/doctors/dr-miroslav-vasilev.jpg",
+    image: "/doctors/miroslav-vasilev.jpg",
     imageAlt: "Портрет на д-р Мирослав Василев",
     philosophy:
       "Първо се вижда цялата картина: захапка, кост и това, което човекът иска да усеща. Техниката идва след случая, не преди него.",
