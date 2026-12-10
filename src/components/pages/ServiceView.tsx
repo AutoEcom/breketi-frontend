@@ -126,7 +126,7 @@ export function ServiceView(content: ServiceContent) {
       >
           {content.steps.map((step, index) => (
             <motion.div key={step.title} variants={fadeUp}>
-              <GlassCard padding="lg" glow={index % 2 === 0 ? "md" : "sm"} className="h-full">
+              <GlassCard padding="lg" glow={index % 2 === 0 ? "md" : undefined} className="h-full">
                 <div className="flex items-center justify-between gap-4">
                   <p className="text-accent font-serif text-sm italic">
                     {String(index + 1).padStart(2, "0")}

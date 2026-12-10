@@ -18,7 +18,7 @@ export function WhyBreketi() {
           viewport={{ once: true, amount: 0.35 }}
           variants={fadeUp}
         >
-          <GlassCard padding="lg" glow="lg">
+          <GlassCard padding="lg">
             <div className="grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-end">
               <div>
                 <Badge>Екип</Badge>

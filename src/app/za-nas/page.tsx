@@ -34,7 +34,7 @@ export default function AboutPage() {
             </div>
             <div className="mt-10 grid gap-5 lg:grid-cols-2">
               {doctors.map((doctor) => (
-                <GlassCard key={doctor.slug} padding="lg" glow="sm" className="h-full">
+                <GlassCard key={doctor.slug} padding="lg" className="h-full">
                   <div className="flex items-center gap-4">
                     <Image
                       src={doctor.image}

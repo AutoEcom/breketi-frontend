@@ -90,7 +90,7 @@ export function PricesView() {
             variants={stagger}
           >
             <motion.div variants={fadeUp}>
-              <GlassCard padding="lg" glow="lg" className="max-w-3xl">
+              <GlassCard padding="lg" className="max-w-3xl">
                 <IconTile name="percent" tone="accent" />
                 <h2 className="text-text-primary mt-5 font-serif text-4xl tracking-tight sm:text-5xl">
                   На изплащане, с 0% лихва
