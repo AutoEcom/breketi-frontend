@@ -22,6 +22,7 @@ type GlassCardProps = Omit<HTMLMotionProps<"div">, "children"> & {
   padding?: keyof typeof pads;
   blur?: keyof typeof blurs;
   interactive?: boolean;
+  glow?: "sm" | "md" | "lg";
 };
 
 export function GlassCard({
@@ -29,6 +30,7 @@ export function GlassCard({
   padding = "md",
   blur = "xl",
   interactive = false,
+  glow,
   children,
   ...props
 }: GlassCardProps) {
@@ -38,12 +40,13 @@ export function GlassCard({
       whileHover={interactive ? { y: -6, scale: 1.012 } : props.whileHover}
       transition={{ duration: 0.45, ease: easePremium }}
       className={cn(
-        "border-glass-border bg-glass shadow-glass rounded-3xl border backdrop-saturate-150",
+        "border-glass-border bg-glass shadow-glass relative rounded-3xl border backdrop-saturate-150",
         blurs[blur],
         pads[padding],
         className,
       )}
     >
+      {glow ? <span aria-hidden className={`card-glow card-glow-${glow}`} /> : null}
       {children}
     </motion.div>
   );

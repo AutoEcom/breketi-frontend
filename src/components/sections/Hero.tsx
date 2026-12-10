@@ -11,10 +11,7 @@ import { easePremium, fadeUp, stagger } from "@/lib/motion";
 export function Hero() {
   return (
     <section id="top" className="relative pt-32 pb-16 md:pt-40 md:pb-24">
-      <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="bg-primary absolute top-10 left-[8%] h-64 w-64 rounded-full opacity-20 blur-3xl" />
-        <div className="bg-accent absolute top-24 right-[4%] h-72 w-72 rounded-full opacity-30 blur-3xl" />
-      </div>
+      <div aria-hidden className="hero-glow" />
 
       <Container className="relative">
         <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-10">

@@ -1,9 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { PageIntro } from "@/components/layout/PageIntro";
+import { ConsultBand } from "@/components/pages/ConsultBand";
 import { Container } from "@/components/ui/Container";
 import { GlassCard } from "@/components/ui/GlassCard";
-import { GlowField } from "@/components/ui/GlowField";
 import { doctors } from "@/lib/doctors";
 import { pageMeta } from "@/lib/seo";
 
@@ -23,7 +23,6 @@ export default function AboutPage() {
       />
 
       <section className="pb-20 md:pb-28">
-        <GlowField>
           <Container>
             <div className="max-w-2xl">
               <h2 className="text-text-primary font-serif text-4xl tracking-tight sm:text-5xl">
@@ -35,7 +34,7 @@ export default function AboutPage() {
             </div>
             <div className="mt-10 grid gap-5 lg:grid-cols-2">
               {doctors.map((doctor) => (
-                <GlassCard key={doctor.slug} padding="lg" className="h-full">
+                <GlassCard key={doctor.slug} padding="lg" glow="sm" className="h-full">
                   <div className="flex items-center gap-4">
                     <Image
                       src={doctor.image}
@@ -60,12 +59,11 @@ export default function AboutPage() {
               ))}
             </div>
           </Container>
-        </GlowField>
       </section>
 
       <section className="pb-20 md:pb-28">
         <Container>
-          <GlassCard padding="lg" className="max-w-3xl">
+          <GlassCard padding="lg" glow="md" className="max-w-3xl">
             <h2 className="text-text-primary font-serif text-4xl tracking-tight sm:text-5xl">
               Защо Breketi
             </h2>
@@ -80,7 +78,7 @@ export default function AboutPage() {
 
       <section className="pb-20 md:pb-28">
         <Container>
-          <GlassCard padding="lg" className="max-w-3xl">
+          <GlassCard padding="lg" glow="lg" className="max-w-3xl">
             <p className="text-primary text-xs font-medium tracking-[0.18em] uppercase">Студио</p>
             <h2 className="text-text-primary mt-4 font-serif text-4xl tracking-tight sm:text-5xl">
               Част от Denta Art
@@ -101,6 +99,11 @@ export default function AboutPage() {
           </GlassCard>
         </Container>
       </section>
+
+      <ConsultBand
+        title="Ела да видим кой води случая."
+        text="Консултацията показва пътя и кой от лекарите го поема. Без натиск да започнеш веднага."
+      />
     </main>
   );
 }

@@ -5,7 +5,6 @@ import Link from "next/link";
 import { ConsultBand } from "@/components/pages/ConsultBand";
 import { Container } from "@/components/ui/Container";
 import { GlassCard } from "@/components/ui/GlassCard";
-import { GlowField } from "@/components/ui/GlowField";
 import { IconTile, type IconName } from "@/components/ui/IconTile";
 import { fadeUp, stagger } from "@/lib/motion";
 
@@ -52,7 +51,6 @@ export function PricesView() {
       </section>
 
       <section className="pb-16 md:pb-20">
-        <GlowField>
         <Container>
           <motion.div
             className="grid gap-5 lg:grid-cols-2"
@@ -63,7 +61,7 @@ export function PricesView() {
           >
             {options.map((option) => (
               <motion.div key={option.href} variants={fadeUp}>
-                <GlassCard padding="lg" className="flex h-full flex-col">
+                <GlassCard padding="lg" glow={option.tone === "accent" ? "sm" : "md"} className="flex h-full flex-col">
                   <IconTile name={option.icon} tone={option.tone} />
                   <h2 className="text-text-primary mt-6 font-serif text-4xl tracking-tight">
                     {option.title}
@@ -81,7 +79,6 @@ export function PricesView() {
             ))}
           </motion.div>
         </Container>
-        </GlowField>
       </section>
 
       <section className="pb-20 md:pb-28">
@@ -93,7 +90,7 @@ export function PricesView() {
             variants={stagger}
           >
             <motion.div variants={fadeUp}>
-              <GlassCard padding="lg" className="max-w-3xl">
+              <GlassCard padding="lg" glow="lg" className="max-w-3xl">
                 <IconTile name="percent" tone="accent" />
                 <h2 className="text-text-primary mt-5 font-serif text-4xl tracking-tight sm:text-5xl">
                   На изплащане, с 0% лихва

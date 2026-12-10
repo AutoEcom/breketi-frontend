@@ -16,8 +16,8 @@ export function FinalCta() {
           viewport={{ once: true, amount: 0.45 }}
           variants={fadeUp}
         >
-          <GlassCard padding="lg" className="px-6 py-14 text-center sm:px-10 md:py-20">
-            <div className="mx-auto max-w-2xl">
+          <GlassCard padding="lg" className="px-6 py-14 text-center sm:px-10 md:py-20" glow="lg">
+            <div className="relative mx-auto max-w-2xl">
               <h2 className="text-text-primary font-serif text-4xl tracking-tight text-balance sm:text-6xl">
                 Първата визита е разговор.
               </h2>

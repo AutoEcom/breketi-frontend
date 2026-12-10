@@ -5,7 +5,6 @@ import { ConsultBand } from "@/components/pages/ConsultBand";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { GlassCard } from "@/components/ui/GlassCard";
-import { GlowField } from "@/components/ui/GlowField";
 import { IconTile, type IconName } from "@/components/ui/IconTile";
 import { PhotoSlot } from "@/components/ui/PhotoSlot";
 import { fadeUp, stagger } from "@/lib/motion";
@@ -91,7 +90,7 @@ export function ServiceView(content: ServiceContent) {
       {content.focus ? (
         <section className="pb-16 md:pb-20">
           <Container>
-            <GlassCard padding="lg" className="max-w-3xl">
+            <GlassCard padding="lg" glow="lg" className="max-w-3xl">
               <IconTile name={content.focus.icon ?? "clock"} tone={content.focus.tone ?? "primary"} />
               <h2 className="text-text-primary mt-5 font-serif text-3xl tracking-tight sm:text-4xl">
                 {content.focus.title}
@@ -123,12 +122,11 @@ export function ServiceView(content: ServiceContent) {
       <Section
         title={content.processTitle}
         intro={content.processIntro}
-        glow
         className="grid gap-5 md:grid-cols-2"
       >
           {content.steps.map((step, index) => (
             <motion.div key={step.title} variants={fadeUp}>
-              <GlassCard padding="lg" className="h-full">
+              <GlassCard padding="lg" glow={index % 2 === 0 ? "md" : "sm"} className="h-full">
                 <div className="flex items-center justify-between gap-4">
                   <p className="text-accent font-serif text-sm italic">
                     {String(index + 1).padStart(2, "0")}
@@ -179,16 +177,15 @@ function Section({
   intro,
   children,
   className,
-  glow = false,
 }: {
   title: string;
   intro: string;
   children: ReactNode;
   className: string;
-  glow?: boolean;
 }) {
-  const body = (
-    <Container>
+  return (
+    <section className="pb-20 md:pb-28">
+      <Container>
       <motion.div
         initial="hidden"
         whileInView="visible"
@@ -208,8 +205,7 @@ function Section({
       >
         {children}
       </motion.div>
-    </Container>
+      </Container>
+    </section>
   );
-
-  return <section className="pb-20 md:pb-28">{glow ? <GlowField>{body}</GlowField> : body}</section>;
 }
