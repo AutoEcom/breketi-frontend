@@ -1,7 +1,6 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
-import Image from "next/image";
 import Link from "next/link";
 import { ConsultBand } from "@/components/pages/ConsultBand";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -119,13 +118,10 @@ function Portrait({ src, alt }: { src: string; alt: string }) {
       transition={{ duration: 7, repeat: Infinity, ease: easePremium }}
     >
       <div className="border-glass-border shadow-glass relative aspect-[3/4] overflow-hidden rounded-[1.75rem] border">
-        <Image
+        <img
           src={src}
           alt={alt}
-          fill
-          priority
-          sizes="(min-width: 1024px) 28rem, (min-width: 640px) 28rem, calc(100vw - 2.5rem)"
-          className="object-cover object-top"
+          className="absolute inset-0 h-full w-full object-cover object-top"
         />
       </div>
     </motion.div>

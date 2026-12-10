@@ -1,7 +1,6 @@
 "use client";
 
 import { motion, type Variants } from "framer-motion";
-import Image from "next/image";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
@@ -105,13 +104,7 @@ function LogoSlot({ logo }: { logo: TreatmentLogo }) {
   return (
     <div className="grid h-12 w-12 shrink-0 place-items-center overflow-hidden rounded-2xl border border-white/80 bg-white/75 dark:border-white/10 dark:bg-white/5">
       {logo.src ? (
-        <Image
-          src={logo.src}
-          alt={logo.alt}
-          width={32}
-          height={32}
-          className="h-8 w-8 object-contain"
-        />
+        <img src={logo.src} alt={logo.alt} className="h-8 w-8 object-contain" />
       ) : (
         <span aria-label={logo.alt} className="text-text-secondary font-serif text-sm tracking-wide">
           {logo.mark}

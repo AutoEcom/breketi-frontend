@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { PageIntro } from "@/components/layout/PageIntro";
 import { ConsultBand } from "@/components/pages/ConsultBand";
@@ -36,12 +35,9 @@ export default function AboutPage() {
               {doctors.map((doctor) => (
                 <GlassCard key={doctor.slug} padding="lg" className="h-full">
                   <div className="flex items-center gap-4">
-                    <Image
+                    <img
                       src={doctor.image}
                       alt={doctor.imageAlt}
-                      width={128}
-                      height={128}
-                      sizes="64px"
                       className="h-16 w-16 shrink-0 rounded-full object-cover object-top"
                     />
                     <div>
