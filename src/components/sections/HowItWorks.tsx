@@ -10,17 +10,17 @@ const steps = [
   {
     index: "01",
     title: "Консултация",
-    text: "Виждаме усмивката и какво ти пречи в ежедневието. Без план на сила.",
+    text: "Преглед на усмивката и захапката. Казваме коя система е подходяща.",
   },
   {
     index: "02",
     title: "План",
-    text: "Six Month Smiles или Invisalign, със срок, който виждаш преди да кажеш да.",
+    text: "Срок, етапи и цена преди началото. За Invisalign планът се вижда и на екрана.",
   },
   {
     index: "03",
     title: "Резултат",
-    text: "Подредена усмивка, която отблизо изглежда твоя.",
+    text: "Подредена усмивка и ретейнер, който я задържа.",
   },
 ];
 
@@ -37,7 +37,7 @@ export function HowItWorks() {
           <motion.div variants={fadeUp} className="max-w-2xl">
             <Badge>Как работи</Badge>
             <h2 className="text-text-primary mt-5 font-serif text-4xl tracking-tight sm:text-5xl">
-              Три стъпки. Без бързане.
+              Три стъпки до резултата.
             </h2>
           </motion.div>
 

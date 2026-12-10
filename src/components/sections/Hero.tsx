@@ -22,17 +22,17 @@ export function Hero() {
             variants={stagger}
           >
             <motion.div variants={fadeUp}>
-              <Badge>Дискретна ортодонтия</Badge>
+              <Badge>Ортодонтия</Badge>
             </motion.div>
             <motion.h1
               variants={fadeUp}
               className="text-text-primary mt-7 max-w-3xl font-serif text-[3.55rem] leading-[0.88] font-normal tracking-[-0.055em] sm:text-7xl lg:text-[5.85rem]"
             >
-              <span className="block text-[0.72em] tracking-[-0.045em]">Дискретна</span>
+              <span className="block text-[0.72em] tracking-[-0.045em]">Подредена</span>
               <span className="text-primary mt-1 block italic">усмивка.</span>
               <span className="text-text-secondary mt-6 flex items-center gap-3 font-serif text-lg leading-none font-normal tracking-normal italic sm:text-[1.65rem]">
                 <span className="bg-accent inline-block h-px w-10 not-italic" aria-hidden />
-                без дълго чакане
+                с ясен срок
               </span>
             </motion.h1>
             <motion.p
@@ -49,7 +49,7 @@ export function Hero() {
               variants={fadeUp}
               className="text-text-secondary mt-5 max-w-xl text-lg leading-relaxed"
             >
-              Six Month Smiles или Invisalign. Избираш, след като видиш плана — не преди това.
+              Six Month Smiles и Invisalign при д-р Анита Радева и д-р Мирослав Василев в Denta Art. Планът и срокът се уточняват преди началото.
             </motion.p>
             <motion.div variants={fadeUp} className="mt-8 flex flex-wrap gap-3">
               <Button href="/kontakti" size="lg">
@@ -110,7 +110,7 @@ function PlanCard() {
         >
           <GlassCard blur="2xl" padding="lg">
             <p className="text-text-secondary text-[0.68rem] font-medium tracking-[0.22em] uppercase">
-              Твоят план
+              Лечение
             </p>
             <p className="text-text-primary mt-5 font-serif text-4xl tracking-[-0.03em] sm:text-[2.75rem]">
               Six Month Smiles
@@ -120,7 +120,7 @@ function PlanCard() {
               <span className="text-accent px-2" aria-hidden>
                 •
               </span>
-              Дискретни брекети
+              Козметични брекети
             </p>
 
             <div className="mt-8 flex items-end gap-4">
@@ -128,7 +128,7 @@ function PlanCard() {
                 6
               </p>
               <p className="text-text-secondary max-w-[12rem] pb-2 text-sm leading-relaxed">
-                месеца, в които усмивката се подрежда тихо
+                месеца средно за видимата усмивка
               </p>
             </div>
 
@@ -146,13 +146,13 @@ function PlanCard() {
               </div>
               <div>
                 <p className="text-text-secondary text-[0.68rem] tracking-[0.16em] uppercase">
-                  Усещане
+                  Резултат
                 </p>
                 <p className="text-text-primary mt-2 font-serif text-lg tracking-tight">
                   <span className="text-accent mr-1.5 font-sans" aria-hidden>
                     →
                   </span>
-                  Леко и предвидимо
+                  Подредена линия
                 </p>
               </div>
             </div>

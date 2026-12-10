@@ -101,8 +101,8 @@ export function DoctorView({ doctor }: { doctor: Doctor }) {
       </section>
 
       <ConsultBand
-        title="Първият час е разговор."
-        text={`С ${doctor.name} виждаш дали пътят е Six Month Smiles, Invisalign или и двете.`}
+        title="Запазете час за консултация."
+        text={`Преглед при ${doctor.name} в Denta Art. На него се уточнява дали лечението е със Six Month Smiles или с Invisalign.`}
       />
     </main>
   );

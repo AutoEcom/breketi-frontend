@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Процес",
-  "От първия разговор до готовата усмивка. Четирите стъпки на лечението в Breketi.",
+  "От първата консултация до ретейнера. Как протича лечението със Six Month Smiles и Invisalign в Denta Art.",
   "/proces",
 );
 

@@ -2,9 +2,9 @@ import type { NavLink, QuizStep, Treatment, TrustItem } from "@/types";
 
 export const site = {
   name: "Breketi",
-  title: "Breketi — Премиум ортодонтия",
+  title: "Breketi — Six Month Smiles и Invisalign",
   description:
-    "Six Month Smiles и Invisalign в спокойна клиника. Дискретни лечения с ясен план и много въздух около усмивката.",
+    "Six Month Smiles и Invisalign в Denta Art. д-р Анита Радева и д-р Мирослав Василев.",
   url: "https://breketi.bg",
 } as const;
 
@@ -29,9 +29,9 @@ export const secondaryNav: NavLink[] = [
 ];
 
 export const trustItems: TrustItem[] = [
-  { value: "6 мес.", label: "Често стига за видима промяна" },
-  { value: "2 пътя", label: "Брекети или алайнери" },
-  { value: "План", label: "Виждаш го преди да започнеш" },
+  { value: "6 мес.", label: "Среден срок за видимата усмивка" },
+  { value: "2 системи", label: "Брекети или алайнери" },
+  { value: "План", label: "Виждате го преди началото" },
 ];
 
 export const treatments: Treatment[] = [
@@ -46,9 +46,9 @@ export const treatments: Treatment[] = [
       mark: "SMS",
     },
     benefits: [
-      { icon: "clock", text: "Ясен кратък срок" },
-      { icon: "spark", text: "Дискретна естетика" },
-      { icon: "wallet", text: "Спокоен бюджет" },
+      { icon: "clock", text: "Средно около 6 месеца" },
+      { icon: "spark", text: "Козметични брекети" },
+      { icon: "wallet", text: "Ясна цена" },
     ],
   },
   {
@@ -63,8 +63,8 @@ export const treatments: Treatment[] = [
     },
     benefits: [
       { icon: "eye", text: "Почти невидими" },
-      { icon: "feather", text: "Мек ежедневен комфорт" },
-      { icon: "sliders", text: "Пълен контрол върху плана" },
+      { icon: "feather", text: "Свалят се за хранене" },
+      { icon: "sliders", text: "План преди началото" },
     ],
   },
 ];
@@ -72,17 +72,17 @@ export const treatments: Treatment[] = [
 export const quizSteps: QuizStep[] = [
   {
     index: "01",
-    title: "Какво те спира",
-    text: "Срок, естетика или усещането в ежедневието.",
+    title: "Какво Ви пречи",
+    text: "Срокът, видът на системата или ежедневието по време на лечението.",
   },
   {
     index: "02",
-    title: "Кой път ти пасва",
-    text: "Дискретни брекети, алайнери или разговор и за двете.",
+    title: "Коя система пасва",
+    text: "Six Month Smiles, Invisalign или преглед и за двете.",
   },
   {
     index: "03",
-    title: "Час без догадки",
-    text: "Идваш с посока, не с отворен въпрос.",
+    title: "Записване на час",
+    text: "Идвате с ясна посока за консултацията в Denta Art.",
   },
 ];

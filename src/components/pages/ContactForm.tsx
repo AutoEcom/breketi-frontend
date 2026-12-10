@@ -22,7 +22,7 @@ export function ContactForm() {
           rows={4}
           required
           className="border-glass-border text-text-primary placeholder:text-text-secondary/70 focus:border-primary/40 w-full resize-none rounded-2xl border bg-white/75 px-4 py-3 text-base outline-none dark:bg-white/5"
-          placeholder="Кога ти е удобно и какво те води"
+          placeholder="Кога Ви е удобно и какво искате да променим"
         />
       </label>
       <Button type="submit" size="lg" className="mt-2 w-full sm:w-auto">
@@ -30,7 +30,7 @@ export function ContactForm() {
       </Button>
       {sent ? (
         <p className="text-text-secondary text-sm leading-relaxed" role="status">
-          Формата още не изпраща съобщения. Часът се записва, когато я свържем.
+          Заявката остава на тази страница и не се изпраща автоматично.
         </p>
       ) : null}
     </form>

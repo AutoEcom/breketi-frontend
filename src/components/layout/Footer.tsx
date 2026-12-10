@@ -32,8 +32,8 @@ export function Footer() {
               Контакт
             </p>
             <ul className="text-text-secondary mt-5 space-y-3 text-sm leading-relaxed">
-              <li>Телефон — добавя се</li>
-              <li>Адрес — добавя се</li>
+              <li>Телефон — по запитване</li>
+              <li>ул. Филип Кутев 14, кв. Хладилника</li>
               <li>Часове по уговорка</li>
             </ul>
           </div>

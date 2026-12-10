@@ -144,7 +144,7 @@ export function ServiceView(content: ServiceContent) {
 
       <Section
         title="Предимства"
-        intro="Какво се променя в ежедневието ти."
+        intro="Какво отличава лечението."
         className="grid gap-5 sm:grid-cols-2"
       >
           {content.benefits.map((benefit) => (

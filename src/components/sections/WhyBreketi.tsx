@@ -23,11 +23,11 @@ export function WhyBreketi() {
               <div>
                 <Badge>Екип</Badge>
                 <h2 className="text-text-primary mt-5 font-serif text-4xl tracking-tight sm:text-5xl">
-                  Защо Breketi
+                  Ортодонтите на Denta Art
                 </h2>
                 <p className="text-text-secondary mt-4 max-w-xl text-lg leading-relaxed">
-                  Breketi е ортодонтията на Denta Art. Двама лекари водят Six Month Smiles и
-                  Invisalign — от първия разговор до готовата усмивка.
+                  д-р Анита Радева и д-р Мирослав Василев водят Six Month Smiles и Invisalign в Denta
+                  Art — от консултацията до ретейнера.
                 </p>
               </div>
 

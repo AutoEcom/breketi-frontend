@@ -30,9 +30,9 @@ export function TrustBar() {
                   Google
                 </p>
                 <p className="text-text-primary mt-1 font-serif text-2xl tracking-tight">
-                  Оценката се появява тук
+                  Отзиви на Denta Art
                 </p>
-                <p className="text-text-secondary mt-1 text-sm">Без примерна цифра, докато профилът се свърже.</p>
+                <p className="text-text-secondary mt-1 text-sm">Оценките са в публичния профил на студиото.</p>
               </div>
             </motion.div>
 

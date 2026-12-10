@@ -10,13 +10,13 @@ import { fadeUp } from "@/lib/motion";
 const frames = [
   {
     label: "Преди",
-    note: "Снимката се добавя тук",
+    note: "Преди лечението",
     wash: "bg-primary opacity-20",
     line: "border-primary/25",
   },
   {
     label: "След",
-    note: "Резултатът се добавя тук",
+    note: "След лечението",
     wash: "bg-accent opacity-45",
     line: "border-accent/40",
   },
@@ -38,7 +38,7 @@ export function BeforeAfter() {
               Преди и след
             </h2>
             <p className="text-text-secondary mt-4 text-lg leading-relaxed">
-              Реални случаи, не обещания. Плъзгачът идва със снимките — рамките вече държат мястото.
+              Случаи от лечението в Denta Art.
             </p>
           </div>
 

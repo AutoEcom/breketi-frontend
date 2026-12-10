@@ -7,7 +7,7 @@ import { quizSteps } from "@/lib/site";
 
 export const metadata = pageMeta(
   "Тест",
-  "Кратък тест, който подрежда Six Month Smiles и Invisalign преди първата визита. Въпросите се включват след това.",
+  "Три въпроса преди консултацията в Denta Art: Six Month Smiles, Invisalign или и двете.",
   "/quiz",
 );
 
@@ -16,8 +16,8 @@ export default function QuizPage() {
     <main>
       <PageIntro
         eyebrow="2 минути"
-        title="Кои брекети са за теб"
-        description="Три кратки стъпки. Самите въпроси се включват после — сега страницата държи посоката."
+        title="Коя система Ви подхожда"
+        description="Три кратки стъпки преди консултацията при ортодонтите на Denta Art."
       />
       <section className="pb-20 md:pb-28">
         <Container className="grid gap-5 md:grid-cols-3">

@@ -10,20 +10,20 @@ const points: { icon: IconName; tone: "primary" | "accent"; title: string; text:
   {
     icon: "eye",
     tone: "primary",
-    title: "Крайният резултат, преди старта",
-    text: "Виждаш новата усмивка на екрана, преди да е поставен първият алайнер.",
+    title: "Резултатът, преди старта",
+    text: "Виждате новата усмивка на екрана, преди да е поставен първият алайнер.",
   },
   {
     icon: "scan",
     tone: "accent",
     title: "Бърз и прецизен отпечатък",
-    text: "3D сканирането заменя класическата лъжица и дава точна основа за плана.",
+    text: "3D сканирането заменя класическата лъжица и дава точна основа на плана.",
   },
   {
     icon: "sparkles",
     tone: "primary",
     title: "Индивидуален план",
-    text: "Стъпките са твои. Решаваш, след като ги видиш, не преди това.",
+    text: "Етапите са Ваши. Решавате, след като ги видите.",
   },
 ];
 
@@ -49,10 +49,10 @@ export function IteroScan() {
               variants={fadeUp}
               className="text-text-primary mt-4 max-w-xl font-serif text-4xl tracking-tight text-balance sm:text-5xl"
             >
-              Вижте предварително новата си усмивка
+              Вижте новата си усмивка преди началото
             </motion.h2>
             <motion.p variants={fadeUp} className="text-text-secondary mt-4 max-w-xl text-lg leading-relaxed">
-              Бързо и прецизно 3D дигитално сканиране и индивидуален план за лечение.
+              iTero прави 3D сканиране и индивидуален план за лечение.
             </motion.p>
             <div className="mt-8 grid gap-4">
               {points.map((point) => (
@@ -74,7 +74,7 @@ export function IteroScan() {
               </div>
               <p className="text-text-primary mt-6 font-serif text-3xl tracking-tight">QR код</p>
               <p className="text-text-secondary mt-2 text-sm leading-relaxed">
-                Кодът на д-р Радева се добавя тук.
+                Профил на д-р Анита Радева.
               </p>
             </GlassCard>
           </motion.div>

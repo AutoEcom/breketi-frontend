@@ -1,22 +1,23 @@
 import { PageIntro, PlaceholderBlock } from "@/components/layout/PageIntro";
+import { ConsultBand } from "@/components/pages/ConsultBand";
 import { Container } from "@/components/ui/Container";
 
 const steps = [
   {
-    title: "Първи разговор",
-    text: "Какво те притеснява и как изглежда ежедневието ти. Без план на хартия още.",
+    title: "Първа консултация",
+    text: "Преглед при д-р Анита Радева или д-р Мирослав Василев. Обсъждаме какво искате да промените и коя система е подходяща.",
   },
   {
-    title: "Преглед и посока",
-    text: "Six Month Smiles, Invisalign или и двете — след като има какво да се види.",
+    title: "План",
+    text: "За Six Month Smiles: кои зъби се местят и какъв е срокът. За Invisalign: iTero сканиране и визуализация на екрана преди първия алайнер.",
   },
   {
-    title: "Лечението",
-    text: "Посещенията, усещането и срокът се описват тук, когато текстът е готов.",
+    title: "Лечение",
+    text: "Поставяне на брекетите или носене на алайнерите по плана. Контролните прегледи следят хода.",
   },
   {
     title: "След свалянето",
-    text: "Ретейнери и грижа за резултата. Секцията чака съдържанието си.",
+    text: "Ретейнерът задържа резултата. Без него зъбите имат склонност да се върнат към старото положение.",
   },
 ];
 
@@ -26,7 +27,7 @@ export function ProcessView() {
       <PageIntro
         eyebrow="Процес"
         title="От първия час до готовата усмивка"
-        description="Четири спокойни стъпки. Подробностите се попълват — структурата вече държи реда им."
+        description="Четири стъпки от консултацията до ретейнера. Лечението се води в Denta Art."
       />
       <section className="pb-20 md:pb-28">
         <Container className="grid gap-5 md:grid-cols-2">
@@ -39,6 +40,10 @@ export function ProcessView() {
           ))}
         </Container>
       </section>
+      <ConsultBand
+        title="Запазете час за консултация."
+        text="Първата стъпка е преглед при ортодонтите на Denta Art."
+      />
     </main>
   );
 }

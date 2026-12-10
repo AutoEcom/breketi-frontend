@@ -19,7 +19,7 @@ const options: {
   {
     href: "/six-month-smiles",
     title: "Six Month Smiles",
-    text: "Дискретен път с по-кратък хоризонт. За хора, които искат фиксирана система и ясен срок.",
+    text: "Козметични брекети за видимата усмивка. Средно около шест месеца, когато целта е линията отпред.",
     price: "3200",
     icon: "smile",
     tone: "primary",
@@ -27,7 +27,7 @@ const options: {
   {
     href: "/invisalign",
     title: "Invisalign",
-    text: "Сваляеми алайнери и дигитален план преди първата стъпка. За тихо ежедневие.",
+    text: "Прозрачни алайнери. Дигиталният план показва резултата преди началото.",
     price: "4400",
     icon: "sparkles",
     tone: "accent",
@@ -41,7 +41,7 @@ export function PricesView() {
         <Container>
           <p className="text-primary text-xs font-medium tracking-[0.18em] uppercase">Цени</p>
           <h1 className="text-text-primary mt-4 max-w-3xl font-serif text-5xl leading-[0.95] tracking-[-0.03em] sm:text-6xl">
-            Две лечения, две ясни суми
+            Две лечения, две ясни цени
           </h1>
           <p className="text-text-secondary mt-5 max-w-2xl text-lg leading-relaxed">
             Six Month Smiles и Invisalign имат конкретна цена. И двете могат да се платят на вноски
@@ -96,7 +96,7 @@ export function PricesView() {
                   На изплащане, с 0% лихва
                 </h2>
                 <p className="text-text-secondary mt-4 max-w-xl text-lg leading-relaxed">
-                  И двете суми могат да се разпределят на вноски, без оскъпяване. Ритъмът се
+                  И двете суми могат да се разпределят на вноски, без оскъпяване. Схемата се
                   уточнява на консултацията.
                 </p>
               </GlassCard>
@@ -106,8 +106,8 @@ export function PricesView() {
       </section>
 
       <ConsultBand
-        title="Числото е ясно. Пътят се избира после."
-        text="На консултацията виждаш коя система е твоята и как се подрежда плащането."
+        title="Запазете час за консултация."
+        text="На нея уточняваме системата и начина на плащане."
       />
     </main>
   );

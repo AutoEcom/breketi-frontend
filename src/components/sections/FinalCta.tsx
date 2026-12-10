@@ -19,10 +19,10 @@ export function FinalCta() {
           <GlassCard padding="lg" className="px-6 py-14 text-center sm:px-10 md:py-20" glow="lg">
             <div className="relative mx-auto max-w-2xl">
               <h2 className="text-text-primary font-serif text-4xl tracking-tight text-balance sm:text-6xl">
-                Първата визита е разговор.
+                Запазете час за консултация.
               </h2>
               <p className="text-text-secondary mx-auto mt-5 max-w-md text-lg leading-relaxed">
-                Идваш, виждаш плана и решаваш спокойно.
+                В Denta Art ще видите коя система е подходяща и какъв е срокът.
               </p>
               <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
                 <Button href="/kontakti" size="lg">

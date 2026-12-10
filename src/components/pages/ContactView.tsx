@@ -10,13 +10,13 @@ const facts = [
   {
     icon: Phone,
     label: "Телефон",
-    value: "Добавя се",
+    value: "По запитване",
     tone: "text-primary bg-primary/10",
   },
   {
     icon: MapPin,
     label: "Адрес",
-    value: "Добавя се",
+    value: "ул. Филип Кутев 14, кв. Хладилника",
     tone: "text-accent bg-accent/15",
   },
   {
@@ -37,8 +37,7 @@ export function ContactView() {
             Запази час
           </h1>
           <p className="text-text-secondary mt-5 max-w-2xl text-lg leading-relaxed">
-            Първият разговор е кратък. Оставяш име и телефон, а часът се потвърждава, когато формата
-            е свързана.
+            Запишете консултация при д-р Анита Радева или д-р Мирослав Василев в Denta Art.
           </p>
         </Container>
       </section>
@@ -46,7 +45,7 @@ export function ContactView() {
       <section className="pb-10 md:pb-14">
         <Container className="grid gap-5 lg:grid-cols-[0.9fr_1.1fr]">
           <GlassCard padding="lg">
-            <h2 className="text-text-primary font-serif text-3xl tracking-tight">Клиника</h2>
+            <h2 className="text-text-primary font-serif text-3xl tracking-tight">Denta Art</h2>
             <ul className="mt-8 grid gap-6">
               {facts.map((fact) => (
                 <li key={fact.label} className="flex items-start gap-4">
@@ -71,7 +70,7 @@ export function ContactView() {
           <GlassCard padding="lg">
             <h2 className="text-text-primary font-serif text-3xl tracking-tight">Форма</h2>
             <p className="text-text-secondary mt-3 leading-relaxed">
-              Име, телефон и кратко съобщение. Без излишни полета.
+              Име, телефон и кратко съобщение.
             </p>
             <div className="mt-6">
               <ContactForm />

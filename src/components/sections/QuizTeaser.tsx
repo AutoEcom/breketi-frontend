@@ -24,11 +24,10 @@ export function QuizTeaser() {
                   2 минути
                 </p>
                 <h2 className="text-text-primary mt-4 max-w-lg font-serif text-4xl tracking-tight text-balance sm:text-5xl">
-                  Разбери за 2 минути кои брекети са за теб
+                  Коя система Ви подхожда
                 </h2>
                 <p className="text-text-secondary mt-4 max-w-md text-lg leading-relaxed">
-                  Три въпроса. После знаеш дали ти пасват дискретни брекети, алайнери или разговор и
-                  за двете.
+                  Три въпроса. След тях е ясно дали да говорим за Six Month Smiles, Invisalign или и за двете.
                 </p>
                 <Button href="/quiz" size="lg" className="mt-8">
                   Започни теста

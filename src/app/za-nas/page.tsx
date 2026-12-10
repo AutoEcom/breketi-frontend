@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "За нас",
-  "Breketi е ортодонтията на Denta Art. д-р Анита Радева и д-р Мирослав Василев водят Six Month Smiles и Invisalign.",
+  "д-р Анита Радева и д-р Мирослав Василев са ортодонтите на Denta Art. Водят Six Month Smiles и Invisalign.",
   "/za-nas",
 );
 
@@ -17,18 +17,18 @@ export default function AboutPage() {
     <main>
       <PageIntro
         eyebrow="Екип"
-        title="За Breketi"
-        description="Двама лекари водят ортодонтията на Denta Art. Six Month Smiles и Invisalign, с план преди първата стъпка."
+        title="За нас"
+        description="д-р Анита Радева и д-р Мирослав Василев са ортодонтите на Denta Art. Водят Six Month Smiles и Invisalign."
       />
 
       <section className="pb-20 md:pb-28">
           <Container>
             <div className="max-w-2xl">
               <h2 className="text-text-primary font-serif text-4xl tracking-tight sm:text-5xl">
-                Хората, които водят лечението
+                Ортодонтите
               </h2>
               <p className="text-text-secondary mt-4 text-lg leading-relaxed">
-                Кратък екип. Случаят остава при лекаря, който го е видял от първия разговор.
+                Лечението се води от лекаря, който Ви е прегледал.
               </p>
             </div>
             <div className="mt-10 grid gap-5 lg:grid-cols-2">
@@ -61,12 +61,12 @@ export default function AboutPage() {
         <Container>
           <GlassCard padding="lg" glow="md" className="max-w-3xl">
             <h2 className="text-text-primary font-serif text-4xl tracking-tight sm:text-5xl">
-              Защо Breketi
+              Как се избира системата
             </h2>
             <p className="text-text-secondary mt-4 text-lg leading-relaxed">
-              Първо се вижда усмивката, после се избира система. Ако видимата линия стига, пътят често
-              е Six Month Smiles. Ако искаш края на екрана и алайнери, които се свалят, разговорът е
-              за Invisalign. Срокът се казва за твоя случай, не като обща цифра.
+              Първо се преглежда усмивката. Когато целта е видимата линия, често препоръчваме Six Month
+              Smiles. Когато искате алайнери и да видите резултата на екрана, разговорът е за Invisalign.
+              Срокът се определя за Вашия случай.
             </p>
           </GlassCard>
         </Container>
@@ -80,9 +80,8 @@ export default function AboutPage() {
               Част от Denta Art
             </h2>
             <p className="text-text-secondary mt-4 text-lg leading-relaxed">
-              Практиките на Breketi са част от дентално студио Denta Art — София, кв. Хладилника,
-              ул. Филип Кутев 14. Студиото държи визитата да е спокойна и грижата да покрива
-              очакването. Тук водим ортодонтията вътре в това студио.
+              д-р Анита Радева и д-р Мирослав Василев работят в дентално студио Denta Art — София,
+              кв. Хладилника, ул. Филип Кутев 14. Тук се водят Six Month Smiles и Invisalign.
             </p>
             <a
               href="https://dentaart.com/"
@@ -97,8 +96,8 @@ export default function AboutPage() {
       </section>
 
       <ConsultBand
-        title="Ела да видим кой води случая."
-        text="Консултацията показва пътя и кой от лекарите го поема. Без натиск да започнеш веднага."
+        title="Запазете час за консултация."
+        text="Преглед при д-р Анита Радева или д-р Мирослав Василев в Denta Art."
       />
     </main>
   );

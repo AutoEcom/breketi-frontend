@@ -29,11 +29,10 @@ export function TreatmentCards() {
           <motion.div variants={fadeUp} className="max-w-2xl">
             <Badge>Лечения</Badge>
             <h2 className="text-text-primary mt-5 font-serif text-4xl tracking-tight sm:text-5xl">
-              Две системи. Един спокоен избор.
+              Две системи. Един ясен избор.
             </h2>
             <p className="text-text-secondary mt-4 text-lg leading-relaxed">
-              Няма универсални брекети. Тук са двата пътя, с които започваме разговора — фиксиран и
-              подвижен.
+              Six Month Smiles и Invisalign. Ортодонтите на Denta Art препоръчват системата след преглед.
             </p>
           </motion.div>
 

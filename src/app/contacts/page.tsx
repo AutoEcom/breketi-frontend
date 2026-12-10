@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Контакти",
-  "Запази час в Breketi. Телефон, адрес и форма за първия разговор. Каноничната страница е /kontakti.",
+  "Запазете час при д-р Анита Радева или д-р Мирослав Василев в Denta Art. Каноничната страница е /kontakti.",
   "/kontakti",
 );
 
