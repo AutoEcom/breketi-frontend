@@ -17,12 +17,8 @@ export function QuizTeaser() {
           viewport={{ once: true, amount: 0.35 }}
           variants={fadeUp}
         >
-          <GlassCard padding="lg" className="relative overflow-hidden">
-            <div
-              aria-hidden
-              className="bg-accent absolute -top-24 right-0 h-64 w-64 rounded-full opacity-25 blur-3xl"
-            />
-            <div className="relative grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
+          <GlassCard padding="lg">
+            <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
               <div>
                 <p className="text-primary text-xs font-medium tracking-[0.16em] uppercase">
                   2 минути

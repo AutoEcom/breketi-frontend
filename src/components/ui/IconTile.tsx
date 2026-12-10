@@ -1,9 +1,14 @@
 import Calendar from "lucide-react/icons/calendar";
 import Check from "lucide-react/icons/check";
 import Clock from "lucide-react/icons/clock";
+import CircleHelp from "lucide-react/icons/circle-help";
 import Eye from "lucide-react/icons/eye";
+import GraduationCap from "lucide-react/icons/graduation-cap";
 import MapPin from "lucide-react/icons/map-pin";
+import Percent from "lucide-react/icons/percent";
 import Phone from "lucide-react/icons/phone";
+import QrCode from "lucide-react/icons/qr-code";
+import ScanLine from "lucide-react/icons/scan-line";
 import Shield from "lucide-react/icons/shield";
 import Smile from "lucide-react/icons/smile";
 import Sparkles from "lucide-react/icons/sparkles";
@@ -17,8 +22,13 @@ export type IconName =
   | "check"
   | "clock"
   | "eye"
+  | "help"
+  | "graduation"
   | "map"
+  | "percent"
   | "phone"
+  | "qr"
+  | "scan"
   | "shield"
   | "smile"
   | "sparkles"
@@ -29,8 +39,13 @@ const icons: Record<IconName, LucideIcon> = {
   check: Check,
   clock: Clock,
   eye: Eye,
+  help: CircleHelp,
+  graduation: GraduationCap,
   map: MapPin,
+  percent: Percent,
   phone: Phone,
+  qr: QrCode,
+  scan: ScanLine,
   shield: Shield,
   smile: Smile,
   sparkles: Sparkles,

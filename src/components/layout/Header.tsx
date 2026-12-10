@@ -150,7 +150,7 @@ function TreatmentsMenu() {
           active || open ? "text-text-primary" : "text-text-secondary hover:text-text-primary",
         )}
       >
-        Лечения
+        Брекети
         <Chevron open={open} />
       </button>
 

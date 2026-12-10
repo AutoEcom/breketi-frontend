@@ -96,7 +96,7 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
               />
             ) : null}
             <p className="text-text-secondary px-3 pt-4 pb-1 text-xs font-medium tracking-[0.16em] uppercase">
-              Лечения
+              Брекети
             </p>
             {treatmentLinks.map((link) => (
               <MenuLink

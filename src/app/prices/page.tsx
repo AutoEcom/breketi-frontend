@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Цени и финансиране",
-  "Цената се определя след консултация. Six Month Smiles, Invisalign и разсрочено плащане без примерни числа.",
+  "Six Month Smiles е 3200 €, Invisalign е 4400 €. И двете лечения могат да се платят на вноски с 0% лихва.",
   "/prices",
 );
 
